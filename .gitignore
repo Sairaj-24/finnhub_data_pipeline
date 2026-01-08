@@ -1,0 +1,11 @@
+.env
+
+stream.jsonl
+stream0.jsonl
+stream1.jsonl
+
+__pycache__/
+*.pyc
+
+venv/
+.venv/
